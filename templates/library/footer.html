@@ -1,0 +1,84 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer Design</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        footer {
+            padding: 20px 0;
+            background-color: black;
+            color: white;
+        }
+
+        .footer-content {
+            text-align: center;
+            margin: 0 auto;
+            max-width: 1000px;
+            padding: 20px;
+        }
+
+        .footer-content p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-icons img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            transition: opacity 0.3s ease;
+        }
+
+        .social-icons img:hover {
+            opacity: 0.7;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 10px 0;
+            border-top: 1px solid #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Stay connected with us on social media for the latest updates and news.</p>
+            <div class="social-icons">
+                <a href="#">
+                    <img src="{% static 'images/fb-removebg-preview.png' %}" alt="Facebook">
+                </a>
+                <a href="#">
+                    <img src="{% static 'images/wa-removebg-preview.png' %}" alt="WhatsApp">
+                </a>
+                <a href="#">
+                    <img src="{% static 'images/t-removebg-preview.png' %}" alt="Twitter">
+                </a>
+                <a href="#">
+                    <img src="{% static 'images/ins-removebg-preview.png' %}" alt="Instagram">
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 LibrayStack. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
